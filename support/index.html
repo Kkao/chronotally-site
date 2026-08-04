@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0f6472">
+    <meta
+      name="description"
+      content="Support, backup, restore, export, and deletion help for ChronoTally on iPhone."
+    >
+    <link rel="canonical" href="https://kkao.github.io/chronotally-site/support/">
+    <link rel="icon" href="../assets/chronotally-icon.png">
+    <link rel="apple-touch-icon" href="../assets/chronotally-icon.png">
+    <link rel="stylesheet" href="../assets/styles.css">
+    <title>Support — ChronoTally</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../" aria-label="ChronoTally home">
+          <img src="../assets/chronotally-icon.png" alt="" width="40" height="40">
+          <span>ChronoTally</span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="./" aria-current="page">Support</a>
+          <a href="../privacy/">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="document shell">
+      <header class="document-header">
+        <p class="eyebrow">ChronoTally</p>
+        <h1>Support</h1>
+        <p class="document-intro">
+          Find answers about local storage, export, backup, restore, and
+          deletion—or send an email for direct help.
+        </p>
+      </header>
+
+      <section class="contact-card" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Contact support</h2>
+          <p>
+            ChronoTally is independently developed and published by Kevin Kao.
+            Questions, feedback, and bug reports are welcome.
+          </p>
+        </div>
+        <a
+          class="button button-primary"
+          href="mailto:chronotally.support@gmail.com?subject=ChronoTally%20Support"
+        >Email support</a>
+        <p class="contact-address">
+          <a href="mailto:chronotally.support@gmail.com">chronotally.support@gmail.com</a>
+        </p>
+      </section>
+
+      <div class="support-layout">
+        <article class="prose support-content">
+          <section aria-labelledby="before-emailing">
+            <h2 id="before-emailing">Before emailing</h2>
+            <p>Including the following details can make an issue easier to diagnose:</p>
+            <ul>
+              <li>Your ChronoTally version and build number, if available.</li>
+              <li>Your iPhone model and iOS version.</li>
+              <li>The steps that led to the problem and what you expected.</li>
+              <li>A screenshot, if it does not reveal sensitive information.</li>
+            </ul>
+            <div class="notice" role="note">
+              <strong>Protect your data:</strong> Do not attach a ChronoTally
+              backup or include sensitive tally names or timestamps unless it is
+              necessary and you are comfortable sharing them.
+            </div>
+          </section>
+
+          <section aria-labelledby="faq">
+            <h2 id="faq">Frequently asked questions</h2>
+
+            <details>
+              <summary>Where is my ChronoTally data stored?</summary>
+              <p>
+                Tallies and timestamped entries are stored locally in
+                ChronoTally’s private app storage on your iPhone. ChronoTally
+                does not provide automatic cloud sync or send this data to the
+                publisher.
+              </p>
+              <p>
+                Apple may include app data in an iCloud or computer device
+                backup depending on your iOS backup settings.
+              </p>
+            </details>
+
+            <details>
+              <summary>How do I create a complete backup?</summary>
+              <ol>
+                <li>Open the <strong>My Tallies</strong> screen.</li>
+                <li>Open the <strong>Data</strong> menu in the toolbar.</li>
+                <li>Choose <strong>Share Full Backup</strong>.</li>
+                <li>Save the JSON file somewhere you control, such as Files.</li>
+              </ol>
+              <p>The backup includes every tally and timestamped entry.</p>
+            </details>
+
+            <details>
+              <summary>How do I restore a backup?</summary>
+              <ol>
+                <li>Open <strong>My Tallies</strong> and then the <strong>Data</strong> menu.</li>
+                <li>Choose <strong>Restore from Backup</strong>.</li>
+                <li>Select a ChronoTally JSON backup.</li>
+                <li>Review the file summary and choose <strong>Merge</strong> or <strong>Replace</strong>.</li>
+              </ol>
+              <p>
+                Merge adds or updates records from the backup while keeping
+                unrelated current data. Replace permanently removes current
+                tallies and entries, then restores exactly what is in the backup.
+              </p>
+            </details>
+
+            <details>
+              <summary>How do I export one tally as a spreadsheet?</summary>
+              <ol>
+                <li>Open the tally.</li>
+                <li>Open the <strong>More</strong> menu.</li>
+                <li>Choose <strong>Share Entries as CSV</strong>.</li>
+                <li>Select where to save or send the file.</li>
+              </ol>
+              <p>
+                The CSV contains the tally name, entry identifiers, timestamps,
+                and time-zone context.
+              </p>
+            </details>
+
+            <details>
+              <summary>How do I move my data to a new iPhone?</summary>
+              <p>
+                Before changing devices, create a full JSON backup and save it
+                somewhere accessible from the new iPhone. Install ChronoTally on
+                the new device, then use <strong>Restore from Backup</strong>.
+                Keep the backup until you have confirmed the restore.
+              </p>
+            </details>
+
+            <details>
+              <summary>How do I delete a tally and its history?</summary>
+              <p>
+                On <strong>My Tallies</strong>, swipe left on the tally, choose
+                <strong>Delete Tally</strong>, and confirm. This permanently
+                removes that tally and all of its timestamped entries from the
+                app’s active local data.
+              </p>
+              <p>
+                Previously exported files and copies in device backups must be
+                deleted separately.
+              </p>
+            </details>
+
+            <details>
+              <summary>What should I do before reinstalling the app?</summary>
+              <p>
+                Create and verify a full JSON backup first. Uninstalling the app
+                removes its active local data, and the publisher cannot recover
+                that data for you.
+              </p>
+            </details>
+          </section>
+
+          <section aria-labelledby="troubleshooting">
+            <h2 id="troubleshooting">Basic troubleshooting</h2>
+            <ol>
+              <li>Create a full backup if the app is still accessible.</li>
+              <li>Close and reopen ChronoTally.</li>
+              <li>Restart your iPhone.</li>
+              <li>Install available ChronoTally and iOS updates.</li>
+              <li>If the problem continues, email support with the details listed above.</li>
+            </ol>
+          </section>
+
+          <section aria-labelledby="privacy-help">
+            <h2 id="privacy-help">Privacy questions</h2>
+            <p>
+              Read the <a href="../privacy/">ChronoTally Privacy Policy</a> for
+              details about local app data, exports, email support, and this
+              website. Privacy requests can be sent to the same support address.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>© 2026 Kevin Kao. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+          <a href="../">Home</a>
+          <a href="./" aria-current="page">Support</a>
+          <a href="../privacy/">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
